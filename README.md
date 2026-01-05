@@ -138,7 +138,7 @@ POST /search
 Parse and vectorize new data:
 
 ```http
-POST /ingest
+POST /vectorize_batch
 ```
 
 ---
