@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: ./api      
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env               
+    restart: always
+
+  # --- Service 2: The ETL Job ---
+  data-loader:
+    build:
+      context: ./data     
+      dockerfile: Dockerfile
+    env_file:
+      - .env

@@ -1,0 +1,5 @@
+.env
+.env.*
+aws_credentials
+venv/
+__pycache__/

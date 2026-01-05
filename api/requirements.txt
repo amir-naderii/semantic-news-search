@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy<2.0.0
+torch
+transformers>=4.42.0
+sentence-transformers>=3.0.0
+fastapi==0.109.0
+mangum==0.17.0
+uvicorn==0.27.0
+psycopg2-binary==2.9.9
+python-dotenv==1.0.1
