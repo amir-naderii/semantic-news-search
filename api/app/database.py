@@ -2,11 +2,11 @@ import psycopg2
 import os
 from typing import List, Dict
 
-# Configuration (We will set these as Env Vars in AWS Lambda later)
-DB_HOST = os.getenv("DB_HOST", "techpulse-db.cda2m0qkkkp8.us-east-2.rds.amazonaws.com") # <--- PUT YOUR ENDPOINT HERE FOR LOCAL TESTING
-DB_USER = os.getenv("DB_USER", "postgres")
-DB_PASS = os.getenv("DB_PASS", "nPcxRcEuSyYv7hz") # 
-DB_NAME = os.getenv("DB_NAME", "postgres")
+
+DB_HOST = os.getenv("DB_HOST") 
+DB_USER = os.getenv("DB_USER")
+DB_PASS = os.getenv("DB_PASS")
+DB_NAME = os.getenv("DB_NAME")
 
 def get_db_connection():
     return psycopg2.connect(
